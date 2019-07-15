@@ -9,17 +9,32 @@ git clone git@github.com:GoogleCloudPlatform/healthcare-api-dicom-fuse.git
 cd healthcare-api-dicom-fuse
 ```
 
-### 2) Checkout master branch
+### 2) Checkout master & develop branches
 
-`git checkout --track origin/master`
+```
+git checkout --track origin/master
+git pull
+git checkout --track origin/develop
+git pull
+```
 
-Update from remote
+### 3) Update pom.xml version
 
-`git pull`
+Edit pom.xml in the develop branch to update the top-level version and push the commit to the develop branch.
+
+```
+vi pom.xml # Manually bump the version
+git add pom.xml
+git commit -m "Upgrading pom.xml to vX.Y.Z"
+git push
+```
 
 ### 3) Merge features from develop branch into master
 
-`git pull origin develop`
+```
+git checkout master
+git pull origin develop
+```
 
 ### 4) Create new tag
 

@@ -1,0 +1,13 @@
+## Test stand:
+* Google Cloud VM - Windows Server 2016 Datacenter
+* WinFsp - [2019.2](https://github.com/billziss-gh/winfsp/releases/tag/v1.4.19049)
+* SSD - 100 GB 
+* CPU - 12 vCPUs 2.2GHz
+* Memory - 15 Gb
+* VM location - europe-west2
+* Dataset location - europe-west2
+* Files count - 1000
+### Throughput test results:
+| File size MiB | Upload rate - 1 thread MiB/s | Upload rate - 5 thread MiB/s | Upload rate - 16 threads MiB/s | Upload rate - 50 threads MiB/s
+| ------- | -------- | ------ | -------- | ------- |
+| 0,99    | 26.83    | 63.64  | 62.05    | 57.39   |

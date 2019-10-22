@@ -8,6 +8,9 @@
 * Dataset location - europe-west2
 * Files count - 1000
 ### Throughput test results:
-| File size MiB | Upload rate - 1 thread MiB/s | Upload rate - 5 thread MiB/s | Upload rate - 16 threads MiB/s 
+| File size MiB | Upload rate - 1 thread MiB/s | Upload rate - 5 thread MiB/s | Upload rate - 16 threads MiB/s |
 | ------- | -------- | ------ | -------- |
-| 0,99    | 26.83    | 63.64  | 62.05    |
+| 0,99    | 26,83    | 52,25  | 59,77    |
+| 20,84   | 50,57    | 50,6   | 50,7     |
+
+> Note: for small files, you should use more threads. DICOMFuse supports a maximum of 16 threads on Windows.

@@ -8,6 +8,6 @@
 * Dataset location - europe-west2
 * Files count - 1000
 ### Throughput test results:
-| File size MiB | Upload rate - 1 thread MiB/s | Upload rate - 5 thread MiB/s | Upload rate - 16 threads MiB/s | Upload rate - 50 threads MiB/s
-| ------- | -------- | ------ | -------- | ------- |
-| 0,99    | 26.83    | 63.64  | 62.05    | 57.39   |
+| File size MiB | Upload rate - 1 thread MiB/s | Upload rate - 5 thread MiB/s | Upload rate - 16 threads MiB/s 
+| ------- | -------- | ------ | -------- |
+| 0,99    | 26.83    | 63.64  | 62.05    |

@@ -1,5 +1,6 @@
 ## Test stand:
 * Google Cloud VM - Windows Server 2016 Datacenter
+* DICOMFuse - [v1.0.4](https://github.com/GoogleCloudPlatform/healthcare-api-dicom-fuse/releases/tag/v1.0.4)
 * WinFsp - [2019.2](https://github.com/billziss-gh/winfsp/releases/tag/v1.4.19049)
 * SSD - 100 GB 
 * CPU - 12 vCPUs 2.2GHz
